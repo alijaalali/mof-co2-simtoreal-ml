@@ -110,6 +110,10 @@ verified formulas described above, never assumed from a trade name alone.
 30. `36_extended_figures.py` -- builds the label-distribution-shift,
     few-shot calibration-curve, Taylor-diagram, and rank-correlation-
     heatmap figures from the result files above.
+31. `37_calibration_coverage_figure.py` -- builds the nominal-vs-
+    empirical uncertainty-coverage figure comparing GaussianProcess's
+    native predictive std (script 31) against the split-conformal
+    intervals computed in script 33.
 
 `plot_common.py` holds shared plotting utilities (model labels, category
 colors, figure-saving helper) used across the figure-building scripts.
