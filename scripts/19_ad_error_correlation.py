@@ -6,7 +6,7 @@ DATA_DIR = BASE / 'data'
 DIAG_PATH = DATA_DIR / 'feature_space_diagnostics.json'
 BENCH_PATH = DATA_DIR / 'cross_database_benchmark_results.json'
 OUT_PATH = DATA_DIR / 'ad_error_correlation_results.json'
-MODELS = ['RandomForest', 'AdaBoost', 'LinearRegression']
+MODELS = None
 
 def main():
     with open(DIAG_PATH) as f:
@@ -19,8 +19,9 @@ def main():
     real_names_bench = bench['real_material_names']
     y_true = np.array(bench['real_y_true'])
     assert real_names_ad == real_names_bench, 'material order mismatch between diagnostics and benchmark files'
+    models = list(bench['models'].keys())
     results = {}
-    for name in MODELS:
+    for name in models:
         y_pred = np.array(bench['models'][name]['zero_shot_predictions'])
         abs_err = np.abs(y_true - y_pred)
         corr = float(np.corrcoef(mean_knn_dist, abs_err)[0, 1])

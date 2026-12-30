@@ -20,7 +20,7 @@ X0 = (CANVAS_W - 3 * CW - 2 * GAP) / 2
 def _crop_featurespace():
     im = Image.open(os.path.join(FIGDIR, 'fig5_feature_space.png'))
     w, h = im.size
-    crop = im.crop((int(w * 0.02), int(h * 0.03), int(w * 0.5), int(h * 0.5)))
+    crop = im.crop((0, 0, int(w * 0.78), int(h * 0.42)))
     out = os.path.join(FIGDIR, '_crop_input_featurespace.png')
     crop.save(out)
     return out
@@ -28,7 +28,7 @@ def _crop_featurespace():
 def _crop_pareto():
     im = Image.open(os.path.join(FIGDIR, 'fig6_pareto_frontier.png'))
     w, h = im.size
-    crop = im.crop((int(w * 0.02), int(h * 0.1), int(w * 0.98), int(h * 0.96)))
+    crop = im.crop((int(w * 0.01), int(h * 0.01), int(w * 0.99), int(h * 0.99)))
     out = os.path.join(FIGDIR, '_crop_method_pareto.png')
     crop.save(out)
     return out
@@ -36,7 +36,7 @@ def _crop_pareto():
 def _crop_headline():
     im = Image.open(os.path.join(FIGDIR, 'fig1_headline_collapse.png'))
     w, h = im.size
-    crop = im.crop((int(w * 0.02), int(h * 0.12), int(w * 0.98), int(h * 0.9)))
+    crop = im.crop((int(w * 0.01), int(h * 0.01), int(w * 0.99), int(h * 0.93)))
     out = os.path.join(FIGDIR, '_crop_discovery_headline.png')
     crop.save(out)
     return out

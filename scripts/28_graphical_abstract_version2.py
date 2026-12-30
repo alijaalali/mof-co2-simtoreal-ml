@@ -82,9 +82,9 @@ def inset_image(ax, cx, cy, w, h, path):
     ax.add_patch(plt.Rectangle((cx - w / 2, cy - h / 2), w, h, fill=False, edgecolor='#cbd5e0', lw=1.0, zorder=5))
 
 def build():
-    inset_input = crop('fig5_feature_space.png', (0.02, 0.03, 0.5, 0.5), '_crop_input_v2.png')
-    inset_method = crop('fig6_pareto_frontier.png', (0.02, 0.1, 0.98, 0.96), '_crop_method_v2.png')
-    inset_discovery = crop('fig1_headline_collapse.png', (0.02, 0.12, 0.98, 0.9), '_crop_discovery_v2.png')
+    inset_input = crop('fig5_feature_space.png', (0.0, 0.0, 0.78, 0.42), '_crop_input_v2.png')
+    inset_method = crop('fig6_pareto_frontier.png', (0.01, 0.01, 0.99, 0.99), '_crop_method_v2.png')
+    inset_discovery = crop('fig1_headline_collapse.png', (0.01, 0.01, 0.99, 0.93), '_crop_discovery_v2.png')
     fig = plt.figure(figsize=(16, 11))
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, 19)

@@ -154,6 +154,7 @@ def fig6_pareto():
     ax.legend(frameon=False, fontsize=9, loc='upper left', bbox_to_anchor=(1.01, 1.0))
     fig.tight_layout()
     savefig(fig, 'fig6_pareto_frontier.png')
+HEADLINE_SUBSET = ['RandomForest', 'ExtraTrees', 'Bagging', 'AdaBoost', 'XGBoost']
 
 def fig7_noise_hp_sensitivity():
     noise = read_json('noise_robustness_results.json')
@@ -162,24 +163,24 @@ def fig7_noise_hp_sensitivity():
     axes = panel_grid(fig, 2, hspace=0.7)
     ax = axes[0]
     colors = {'RandomForest': '#e41a1c', 'ExtraTrees': '#984ea3', 'Bagging': '#ff7f00', 'AdaBoost': '#377eb8', 'XGBoost': '#4daf4a'}
-    for name, rows in noise.items():
-        if name == 'LinearRegression':
-            continue
+    for name in HEADLINE_SUBSET:
+        rows = noise[name]
         stds = [r['noise_std'] for r in rows]
         zs = [r['zero_shot_R2'] for r in rows]
         ax.plot(stds, zs, 'o-', color=colors.get(name, 'gray'), label=model_label(name), lw=2)
     ax.set_xlabel('Synthetic label-noise std. dev. added to training targets')
     ax.set_ylabel('Zero-shot $R^2$')
-    ax.set_title('(a) Synthetic label noise does not explain the collapse')
+    ax.set_title('(a) Synthetic label noise does not explain the collapse\n(5 headline models; all 24 in SI Table S5)')
     ax.legend(frameon=False, fontsize=8, loc='upper left', bbox_to_anchor=(1.02, 1.0))
     ax2 = axes[1]
-    for name, d in hp.items():
+    for name in HEADLINE_SUBSET:
+        d = hp[name]
         xs = [pt['value'] for pt in d['grid']]
         zs = [pt['zero_shot_R2'] for pt in d['grid']]
         ax2.plot(xs, zs, 'o-', color=colors.get(name, 'gray'), label=model_label(name), lw=2)
     ax2.set_xlabel('Model capacity (number of estimators)')
     ax2.set_ylabel('Zero-shot $R^2$')
-    ax2.set_title('(b) Hyperparameter/capacity tuning does not explain it either')
+    ax2.set_title('(b) Hyperparameter/capacity tuning does not explain it either\n(5 headline models; 17 of 24 in SI Table S5)')
     ax2.legend(frameon=False, fontsize=8, loc='upper left', bbox_to_anchor=(1.02, 1.0))
     fig.tight_layout()
     savefig(fig, 'fig7_noise_hp_sensitivity.png')
@@ -268,7 +269,7 @@ def fig10_error_cdf():
         ax.plot(xs, ys, lw=2, color=colors[name], label=model_label(name))
     for q in (0.7, 0.9):
         ax.axhline(q, color='gray', lw=0.7, ls=':')
-        ax.text(ax.get_xlim()[1] if ax.get_xlim()[1] else 1, q, f' {int(q * 100)}th pct.', fontsize=8, va='center')
+        ax.text(ax.get_xlim()[1] * 0.985, q, f'{int(q * 100)}th pct.', fontsize=8, va='bottom', ha='right')
     ax.set_xlabel('Absolute zero-shot error (mmol/g)')
     ax.set_ylabel('Cumulative fraction of 43 real materials')
     ax.set_title('Cumulative distribution of absolute zero-shot error,\nfour headline model families')

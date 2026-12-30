@@ -91,6 +91,12 @@ verified formulas described above, never assumed from a trade name alone.
     metric table.
 24. `27_graphical_abstract_version1.py`,
     `28_graphical_abstract_version2.py` -- graphical abstract figures.
+25. `30_williams_leverage.py` -- Williams (hat-matrix leverage)
+    applicability-domain diagnostic.
+26. `31_gp_calibration.py` -- Gaussian-process uncertainty-calibration
+    (nominal-vs-empirical coverage) check.
+27. `32_williams_figure.py` -- builds the Williams-leverage figure from
+    script 30's output.
 
 `plot_common.py` holds shared plotting utilities (model labels, category
 colors, figure-saving helper) used across the figure-building scripts.
