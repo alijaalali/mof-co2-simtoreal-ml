@@ -97,6 +97,19 @@ verified formulas described above, never assumed from a trade name alone.
     (nominal-vs-empirical coverage) check.
 27. `32_williams_figure.py` -- builds the Williams-leverage figure from
     script 30's output.
+28. `33_posthoc_extended_analysis.py` -- post-hoc diagnostics computed
+    directly from the core benchmark's saved predictions (no refit):
+    leave-one-out affine recalibration, source-publication cluster-
+    bootstrap confidence intervals, worst-residual and metal-node-
+    subgroup bias breakdowns, cross-model rank correlation, a leave-one-
+    source-publication-out jackknife, and split-conformal prediction-
+    interval coverage.
+29. `35_fewshot_calibration_curve.py` -- how affine-recalibration
+    accuracy scales with the number of real materials used for
+    calibration.
+30. `36_extended_figures.py` -- builds the label-distribution-shift,
+    few-shot calibration-curve, Taylor-diagram, and rank-correlation-
+    heatmap figures from the result files above.
 
 `plot_common.py` holds shared plotting utilities (model labels, category
 colors, figure-saving helper) used across the figure-building scripts.

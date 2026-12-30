@@ -1,24 +1,30 @@
 {
+  "excluded": {
+    "LinearRegression": "ordinary least squares has no capacity hyperparameter",
+    "BayesianRidge": "regularization strength is auto-tuned by evidence maximization",
+    "GaussianProcess": "kernel hyperparameters are auto-optimized at fit time",
+    "ResidualMLP": "prohibitive combined refit cost; seed-stability already covered in script 13",
+    "TabTransformer": "prohibitive combined refit cost; seed-stability already covered in script 13",
+    "TabCNN": "prohibitive combined refit cost; seed-stability already covered in script 13",
+    "WideAndDeep": "prohibitive combined refit cost; seed-stability already covered in script 13"
+  },
   "RandomForest": {
     "param_name": "n_estimators",
     "grid": [
       {
         "value": 50,
-        "in_dist_R2": 0.0556,
         "zero_shot_R2": -0.1914,
-        "elapsed_sec": 59.4
+        "elapsed_sec": 11.2
       },
       {
         "value": 150,
-        "in_dist_R2": 0.0596,
         "zero_shot_R2": -0.1994,
-        "elapsed_sec": 152.3
+        "elapsed_sec": 29.2
       },
       {
         "value": 300,
-        "in_dist_R2": 0.0604,
         "zero_shot_R2": -0.2011,
-        "elapsed_sec": 296.3
+        "elapsed_sec": 57.0
       }
     ]
   },
@@ -27,67 +33,58 @@
     "grid": [
       {
         "value": 50,
-        "in_dist_R2": -0.0622,
         "zero_shot_R2": -0.3026,
-        "elapsed_sec": 28.6
+        "elapsed_sec": 4.0
       },
       {
         "value": 150,
-        "in_dist_R2": -0.0615,
         "zero_shot_R2": -0.2769,
-        "elapsed_sec": 77.0
+        "elapsed_sec": 10.6
       },
       {
         "value": 300,
-        "in_dist_R2": -0.0611,
         "zero_shot_R2": -0.2874,
-        "elapsed_sec": 151.2
+        "elapsed_sec": 20.5
       }
     ]
   },
-  "Bagging": {
-    "param_name": "n_estimators",
-    "grid": [
-      {
-        "value": 20,
-        "in_dist_R2": 0.0483,
-        "zero_shot_R2": -0.2145,
-        "elapsed_sec": 35.2
-      },
-      {
-        "value": 50,
-        "in_dist_R2": 0.0556,
-        "zero_shot_R2": -0.1936,
-        "elapsed_sec": 68.4
-      },
-      {
-        "value": 100,
-        "in_dist_R2": 0.0582,
-        "zero_shot_R2": -0.1861,
-        "elapsed_sec": 131.4
-      }
-    ]
-  },
-  "AdaBoost": {
+  "GradientBoosting": {
     "param_name": "n_estimators",
     "grid": [
       {
         "value": 50,
-        "in_dist_R2": -0.1656,
-        "zero_shot_R2": -0.1381,
-        "elapsed_sec": 267.3
+        "zero_shot_R2": -0.4036,
+        "elapsed_sec": 66.3
       },
       {
-        "value": 100,
-        "in_dist_R2": -0.4105,
-        "zero_shot_R2": -0.1156,
-        "elapsed_sec": 438.5
+        "value": 150,
+        "zero_shot_R2": -0.4493,
+        "elapsed_sec": 200.0
       },
       {
-        "value": 200,
-        "in_dist_R2": -0.6787,
-        "zero_shot_R2": -0.1075,
-        "elapsed_sec": 697.1
+        "value": 300,
+        "zero_shot_R2": -0.4369,
+        "elapsed_sec": 400.7
+      }
+    ]
+  },
+  "HistGradientBoosting": {
+    "param_name": "max_iter",
+    "grid": [
+      {
+        "value": 50,
+        "zero_shot_R2": -0.3517,
+        "elapsed_sec": 6.2
+      },
+      {
+        "value": 150,
+        "zero_shot_R2": -0.3179,
+        "elapsed_sec": 12.5
+      },
+      {
+        "value": 300,
+        "zero_shot_R2": -0.3179,
+        "elapsed_sec": 12.5
       }
     ]
   },
@@ -96,21 +93,253 @@
     "grid": [
       {
         "value": 50,
-        "in_dist_R2": 0.1906,
         "zero_shot_R2": -0.3422,
-        "elapsed_sec": 15.4
+        "elapsed_sec": 3.2
       },
       {
         "value": 150,
-        "in_dist_R2": 0.1993,
         "zero_shot_R2": -0.2164,
-        "elapsed_sec": 29.4
+        "elapsed_sec": 5.6
       },
       {
         "value": 300,
-        "in_dist_R2": 0.1975,
         "zero_shot_R2": -0.1568,
-        "elapsed_sec": 49.9
+        "elapsed_sec": 9.5
+      }
+    ]
+  },
+  "LightGBM": {
+    "param_name": "n_estimators",
+    "grid": [
+      {
+        "value": 50,
+        "zero_shot_R2": -0.3352,
+        "elapsed_sec": 0.7
+      },
+      {
+        "value": 150,
+        "zero_shot_R2": -0.3112,
+        "elapsed_sec": 1.2
+      },
+      {
+        "value": 300,
+        "zero_shot_R2": -0.2785,
+        "elapsed_sec": 1.6
+      }
+    ]
+  },
+  "CatBoost": {
+    "param_name": "n_estimators",
+    "grid": [
+      {
+        "value": 50,
+        "zero_shot_R2": -0.2604,
+        "elapsed_sec": 0.6
+      },
+      {
+        "value": 150,
+        "zero_shot_R2": -0.1551,
+        "elapsed_sec": 1.1
+      },
+      {
+        "value": 300,
+        "zero_shot_R2": -0.2541,
+        "elapsed_sec": 2.0
+      }
+    ]
+  },
+  "AdaBoost": {
+    "param_name": "n_estimators",
+    "grid": [
+      {
+        "value": 50,
+        "zero_shot_R2": -0.1381,
+        "elapsed_sec": 59.8
+      },
+      {
+        "value": 100,
+        "zero_shot_R2": -0.1156,
+        "elapsed_sec": 102.3
+      },
+      {
+        "value": 200,
+        "zero_shot_R2": -0.1075,
+        "elapsed_sec": 169.1
+      }
+    ]
+  },
+  "Bagging": {
+    "param_name": "n_estimators",
+    "grid": [
+      {
+        "value": 20,
+        "zero_shot_R2": -0.2145,
+        "elapsed_sec": 10.4
+      },
+      {
+        "value": 50,
+        "zero_shot_R2": -0.1936,
+        "elapsed_sec": 12.7
+      },
+      {
+        "value": 100,
+        "zero_shot_R2": -0.1861,
+        "elapsed_sec": 23.7
+      }
+    ]
+  },
+  "DecisionTree": {
+    "param_name": "max_depth",
+    "grid": [
+      {
+        "value": 4,
+        "zero_shot_R2": -0.3426,
+        "elapsed_sec": 1.7
+      },
+      {
+        "value": 12,
+        "zero_shot_R2": -0.2375,
+        "elapsed_sec": 4.1
+      },
+      {
+        "value": 24,
+        "zero_shot_R2": -0.3398,
+        "elapsed_sec": 5.9
+      }
+    ]
+  },
+  "Ridge": {
+    "param_name": "alpha",
+    "grid": [
+      {
+        "value": 10.0,
+        "zero_shot_R2": -14.1247,
+        "elapsed_sec": 0.2
+      },
+      {
+        "value": 1.0,
+        "zero_shot_R2": -584.5542,
+        "elapsed_sec": 0.2
+      },
+      {
+        "value": 0.1,
+        "zero_shot_R2": -2348.713,
+        "elapsed_sec": 0.2
+      }
+    ]
+  },
+  "SGDRegressor": {
+    "param_name": "alpha",
+    "grid": [
+      {
+        "value": 0.001,
+        "zero_shot_R2": -0.6882,
+        "elapsed_sec": 0.6
+      },
+      {
+        "value": 0.0001,
+        "zero_shot_R2": -0.9009,
+        "elapsed_sec": 0.6
+      },
+      {
+        "value": 1e-05,
+        "zero_shot_R2": -0.93,
+        "elapsed_sec": 0.6
+      }
+    ]
+  },
+  "PLSRegression": {
+    "param_name": "n_components",
+    "grid": [
+      {
+        "value": 3,
+        "zero_shot_R2": -0.2756,
+        "elapsed_sec": 0.4
+      },
+      {
+        "value": 10,
+        "zero_shot_R2": -0.3325,
+        "elapsed_sec": 1.0
+      },
+      {
+        "value": 20,
+        "zero_shot_R2": -0.732,
+        "elapsed_sec": 1.7
+      }
+    ]
+  },
+  "PolynomialRegression": {
+    "param_name": "degree",
+    "grid": [
+      {
+        "value": 1,
+        "zero_shot_R2": -2422.7773,
+        "elapsed_sec": 0.9
+      },
+      {
+        "value": 2,
+        "zero_shot_R2": -1964.5831,
+        "elapsed_sec": 781.0
+      }
+    ]
+  },
+  "SVM": {
+    "param_name": "C",
+    "grid": [
+      {
+        "value": 0.1,
+        "zero_shot_R2": -0.4264,
+        "elapsed_sec": 2.9
+      },
+      {
+        "value": 1.0,
+        "zero_shot_R2": -0.4739,
+        "elapsed_sec": 3.1
+      },
+      {
+        "value": 10.0,
+        "zero_shot_R2": -0.5752,
+        "elapsed_sec": 3.5
+      }
+    ]
+  },
+  "KNeighbors": {
+    "param_name": "n_neighbors",
+    "grid": [
+      {
+        "value": 3,
+        "zero_shot_R2": -0.4058,
+        "elapsed_sec": 0.3
+      },
+      {
+        "value": 9,
+        "zero_shot_R2": -0.38,
+        "elapsed_sec": 0.2
+      },
+      {
+        "value": 21,
+        "zero_shot_R2": -0.441,
+        "elapsed_sec": 0.2
+      }
+    ]
+  },
+  "MLP": {
+    "param_name": "hidden_layer_sizes",
+    "grid": [
+      {
+        "value": 32,
+        "zero_shot_R2": -0.538,
+        "elapsed_sec": 15.4
+      },
+      {
+        "value": 64,
+        "zero_shot_R2": -0.8346,
+        "elapsed_sec": 24.0
+      },
+      {
+        "value": 128,
+        "zero_shot_R2": -1.1634,
+        "elapsed_sec": 29.3
       }
     ]
   }
