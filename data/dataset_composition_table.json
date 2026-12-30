@@ -1,0 +1,47 @@
+[
+  {
+    "label": "Simulated (hMOF via MOFX-DB, training pool)",
+    "n_rows": 137652,
+    "n_distinct_compositions": 45524,
+    "gini_formula_concentration": 0.464,
+    "n_distinct_metals": 4,
+    "gini_metal_concentration": 0.5026,
+    "top5_metals": {
+      "Zn": 87622,
+      "Cu": 36825,
+      "V": 8329,
+      "Zr": 4876
+    },
+    "co2_uptake_mmol_g_min": 0.0,
+    "co2_uptake_mmol_g_max": 22.368,
+    "co2_uptake_mmol_g_median": 0.46
+  },
+  {
+    "label": "Real (NIST ISODB, zero-shot test set)",
+    "n_rows": 43,
+    "n_distinct_compositions": 35,
+    "n_distinct_source_papers": 33,
+    "n_single_record_source_papers": 28,
+    "gini_source_paper_concentration": 0.2086,
+    "n_distinct_metals": 12,
+    "gini_metal_concentration": 0.4128,
+    "top5_metals": {
+      "Zn": 9,
+      "Al": 8,
+      "Zr": 6,
+      "Cu": 5,
+      "Co": 4
+    },
+    "top5_source_papers_by_n_rows": {
+      "10.1021/acs.jpcc.5b03700": 5,
+      "10.1039/c5cc02539g": 4,
+      "10.1039/c4ta06820c": 2,
+      "10.1016/j.micromeso.2015.02.023": 2,
+      "10.1039/c5dt02379c": 2
+    },
+    "co2_uptake_mmol_g_min": 0.007,
+    "co2_uptake_mmol_g_max": 4.863,
+    "co2_uptake_mmol_g_median": 0.508,
+    "n_extrapolated_uptake": 1
+  }
+]

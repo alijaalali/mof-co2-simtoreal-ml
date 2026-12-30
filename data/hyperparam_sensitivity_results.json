@@ -1,0 +1,117 @@
+{
+  "RandomForest": {
+    "param_name": "n_estimators",
+    "grid": [
+      {
+        "value": 50,
+        "in_dist_R2": 0.0556,
+        "zero_shot_R2": -0.1914,
+        "elapsed_sec": 59.4
+      },
+      {
+        "value": 150,
+        "in_dist_R2": 0.0596,
+        "zero_shot_R2": -0.1994,
+        "elapsed_sec": 152.3
+      },
+      {
+        "value": 300,
+        "in_dist_R2": 0.0604,
+        "zero_shot_R2": -0.2011,
+        "elapsed_sec": 296.3
+      }
+    ]
+  },
+  "ExtraTrees": {
+    "param_name": "n_estimators",
+    "grid": [
+      {
+        "value": 50,
+        "in_dist_R2": -0.0622,
+        "zero_shot_R2": -0.3026,
+        "elapsed_sec": 28.6
+      },
+      {
+        "value": 150,
+        "in_dist_R2": -0.0615,
+        "zero_shot_R2": -0.2769,
+        "elapsed_sec": 77.0
+      },
+      {
+        "value": 300,
+        "in_dist_R2": -0.0611,
+        "zero_shot_R2": -0.2874,
+        "elapsed_sec": 151.2
+      }
+    ]
+  },
+  "Bagging": {
+    "param_name": "n_estimators",
+    "grid": [
+      {
+        "value": 20,
+        "in_dist_R2": 0.0483,
+        "zero_shot_R2": -0.2145,
+        "elapsed_sec": 35.2
+      },
+      {
+        "value": 50,
+        "in_dist_R2": 0.0556,
+        "zero_shot_R2": -0.1936,
+        "elapsed_sec": 68.4
+      },
+      {
+        "value": 100,
+        "in_dist_R2": 0.0582,
+        "zero_shot_R2": -0.1861,
+        "elapsed_sec": 131.4
+      }
+    ]
+  },
+  "AdaBoost": {
+    "param_name": "n_estimators",
+    "grid": [
+      {
+        "value": 50,
+        "in_dist_R2": -0.1656,
+        "zero_shot_R2": -0.1381,
+        "elapsed_sec": 267.3
+      },
+      {
+        "value": 100,
+        "in_dist_R2": -0.4105,
+        "zero_shot_R2": -0.1156,
+        "elapsed_sec": 438.5
+      },
+      {
+        "value": 200,
+        "in_dist_R2": -0.6787,
+        "zero_shot_R2": -0.1075,
+        "elapsed_sec": 697.1
+      }
+    ]
+  },
+  "XGBoost": {
+    "param_name": "n_estimators",
+    "grid": [
+      {
+        "value": 50,
+        "in_dist_R2": 0.1906,
+        "zero_shot_R2": -0.3422,
+        "elapsed_sec": 15.4
+      },
+      {
+        "value": 150,
+        "in_dist_R2": 0.1993,
+        "zero_shot_R2": -0.2164,
+        "elapsed_sec": 29.4
+      },
+      {
+        "value": 300,
+        "in_dist_R2": 0.1975,
+        "zero_shot_R2": -0.1568,
+        "elapsed_sec": 49.9
+      }
+    ]
+  }
+}

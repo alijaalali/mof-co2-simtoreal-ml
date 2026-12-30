@@ -1,0 +1,92 @@
+{
+  "RandomForest": {
+    "in_distribution": {
+      "bias_sq": 0.5029,
+      "variance": 0.0653,
+      "observed_mse": 0.5682,
+      "bias_plus_var": 0.5682
+    },
+    "zero_shot": {
+      "bias_sq": 2.3761,
+      "variance": 0.0183,
+      "observed_mse": 2.3944,
+      "bias_plus_var": 2.3944
+    },
+    "elapsed_sec": 65.2
+  },
+  "ExtraTrees": {
+    "in_distribution": {
+      "bias_sq": 0.5074,
+      "variance": 0.143,
+      "observed_mse": 0.6503,
+      "bias_plus_var": 0.6503
+    },
+    "zero_shot": {
+      "bias_sq": 2.4227,
+      "variance": 0.0175,
+      "observed_mse": 2.4402,
+      "bias_plus_var": 2.4402
+    },
+    "elapsed_sec": 24.9
+  },
+  "Bagging": {
+    "in_distribution": {
+      "bias_sq": 0.509,
+      "variance": 0.0736,
+      "observed_mse": 0.5827,
+      "bias_plus_var": 0.5827
+    },
+    "zero_shot": {
+      "bias_sq": 2.4379,
+      "variance": 0.0446,
+      "observed_mse": 2.4826,
+      "bias_plus_var": 2.4826
+    },
+    "elapsed_sec": 36.8
+  },
+  "AdaBoost": {
+    "in_distribution": {
+      "bias_sq": 0.5547,
+      "variance": 0.0112,
+      "observed_mse": 0.5658,
+      "bias_plus_var": 0.5658
+    },
+    "zero_shot": {
+      "bias_sq": 2.3207,
+      "variance": 0.0105,
+      "observed_mse": 2.3312,
+      "bias_plus_var": 2.3312
+    },
+    "elapsed_sec": 54.9
+  },
+  "XGBoost": {
+    "in_distribution": {
+      "bias_sq": 0.5016,
+      "variance": 0.0182,
+      "observed_mse": 0.5199,
+      "bias_plus_var": 0.5199
+    },
+    "zero_shot": {
+      "bias_sq": 2.4663,
+      "variance": 0.0385,
+      "observed_mse": 2.5049,
+      "bias_plus_var": 2.5049
+    },
+    "elapsed_sec": 24.7
+  },
+  "LinearRegression": {
+    "in_distribution": {
+      "bias_sq": 0.531,
+      "variance": 0.0006,
+      "observed_mse": 0.5317,
+      "bias_plus_var": 0.5317
+    },
+    "zero_shot": {
+      "bias_sq": 2503.151,
+      "variance": 939.5017,
+      "observed_mse": 3442.6527,
+      "bias_plus_var": 3442.6527
+    },
+    "elapsed_sec": 1.5
+  }
+}

@@ -1,0 +1,605 @@
+{
+  "naive_baseline": {
+    "in_distribution_R2": 0.0,
+    "in_distribution_MAE": 0.5627,
+    "zero_shot_R2": -0.1286,
+    "zero_shot_MAE": 1.0133
+  },
+  "feature_correlation": {
+    "columns": [
+      "MagpieData minimum Number",
+      "MagpieData maximum Number",
+      "MagpieData range Number",
+      "MagpieData mean Number",
+      "MagpieData avg_dev Number",
+      "MagpieData mode Number",
+      "MagpieData minimum MendeleevNumber",
+      "MagpieData maximum MendeleevNumber",
+      "MagpieData range MendeleevNumber",
+      "MagpieData mean MendeleevNumber",
+      "MagpieData avg_dev MendeleevNumber",
+      "MagpieData mode MendeleevNumber",
+      "MagpieData minimum AtomicWeight",
+      "MagpieData maximum AtomicWeight",
+      "MagpieData range AtomicWeight"
+    ],
+    "matrix": [
+      [
+        1.0,
+        -0.135,
+        -0.437,
+        0.26,
+        0.013,
+        0.124,
+        -0.073,
+        -0.754,
+        -0.096,
+        -0.491,
+        -0.248,
+        0.023,
+        1.0,
+        -0.129,
+        -0.401
+      ],
+      [
+        -0.135,
+        1.0,
+        0.95,
+        0.4,
+        0.555,
+        0.057,
+        0.038,
+        0.401,
+        0.051,
+        0.088,
+        0.084,
+        -0.096,
+        -0.135,
+        0.993,
+        0.956
+      ],
+      [
+        -0.437,
+        0.95,
+        1.0,
+        0.281,
+        0.499,
+        0.013,
+        0.058,
+        0.601,
+        0.077,
+        0.235,
+        0.155,
+        -0.094,
+        -0.437,
+        0.942,
+        0.994
+      ],
+      [
+        0.26,
+        0.4,
+        0.281,
+        1.0,
+        0.781,
+        0.425,
+        -0.014,
+        0.329,
+        0.087,
+        -0.455,
+        0.006,
+        -0.324,
+        0.26,
+        0.443,
+        0.336
+      ],
+      [
+        0.013,
+        0.555,
+        0.499,
+        0.781,
+        1.0,
+        0.082,
+        0.03,
+        0.515,
+        0.085,
+        0.095,
+        0.355,
+        -0.05,
+        0.013,
+        0.605,
+        0.555
+      ],
+      [
+        0.124,
+        0.057,
+        0.013,
+        0.425,
+        0.082,
+        1.0,
+        -0.036,
+        0.05,
+        0.047,
+        -0.535,
+        -0.154,
+        -0.817,
+        0.124,
+        0.067,
+        0.027
+      ],
+      [
+        -0.073,
+        0.038,
+        0.058,
+        -0.014,
+        0.03,
+        -0.036,
+        1.0,
+        0.048,
+        -0.975,
+        0.151,
+        -0.354,
+        -0.01,
+        -0.073,
+        -0.038,
+        -0.015
+      ],
+      [
+        -0.754,
+        0.401,
+        0.601,
+        0.329,
+        0.515,
+        0.05,
+        0.048,
+        1.0,
+        0.175,
+        0.316,
+        0.377,
+        -0.151,
+        -0.754,
+        0.43,
+        0.61
+      ],
+      [
+        -0.096,
+        0.051,
+        0.077,
+        0.087,
+        0.085,
+        0.047,
+        -0.975,
+        0.175,
+        1.0,
+        -0.079,
+        0.432,
+        -0.023,
+        -0.096,
+        0.133,
+        0.15
+      ],
+      [
+        -0.491,
+        0.088,
+        0.235,
+        -0.455,
+        0.095,
+        -0.535,
+        0.151,
+        0.316,
+        -0.079,
+        1.0,
+        0.561,
+        0.437,
+        -0.491,
+        0.073,
+        0.206
+      ],
+      [
+        -0.248,
+        0.084,
+        0.155,
+        0.006,
+        0.355,
+        -0.154,
+        -0.354,
+        0.377,
+        0.432,
+        0.561,
+        1.0,
+        0.19,
+        -0.248,
+        0.127,
+        0.187
+      ],
+      [
+        0.023,
+        -0.096,
+        -0.094,
+        -0.324,
+        -0.05,
+        -0.817,
+        -0.01,
+        -0.151,
+        -0.023,
+        0.437,
+        0.19,
+        1.0,
+        0.023,
+        -0.1,
+        -0.099
+      ],
+      [
+        1.0,
+        -0.135,
+        -0.437,
+        0.26,
+        0.013,
+        0.124,
+        -0.073,
+        -0.754,
+        -0.096,
+        -0.491,
+        -0.248,
+        0.023,
+        1.0,
+        -0.129,
+        -0.401
+      ],
+      [
+        -0.129,
+        0.993,
+        0.942,
+        0.443,
+        0.605,
+        0.067,
+        -0.038,
+        0.43,
+        0.133,
+        0.073,
+        0.127,
+        -0.1,
+        -0.129,
+        1.0,
+        0.96
+      ],
+      [
+        -0.401,
+        0.956,
+        0.994,
+        0.336,
+        0.555,
+        0.027,
+        -0.015,
+        0.61,
+        0.15,
+        0.206,
+        0.187,
+        -0.099,
+        -0.401,
+        0.96,
+        1.0
+      ]
+    ]
+  },
+  "feature_importance_by_model": {
+    "RandomForest": [
+      {
+        "feature": "MagpieData avg_dev NUnfilled",
+        "importance": 0.1923
+      },
+      {
+        "feature": "MagpieData avg_dev CovalentRadius",
+        "importance": 0.05462
+      },
+      {
+        "feature": "MagpieData avg_dev MendeleevNumber",
+        "importance": 0.0472
+      },
+      {
+        "feature": "MagpieData mean MendeleevNumber",
+        "importance": 0.04553
+      },
+      {
+        "feature": "MagpieData avg_dev MeltingT",
+        "importance": 0.03252
+      },
+      {
+        "feature": "MagpieData maximum Electronegativity",
+        "importance": 0.03103
+      },
+      {
+        "feature": "MagpieData mean MeltingT",
+        "importance": 0.02844
+      },
+      {
+        "feature": "MagpieData avg_dev GSbandgap",
+        "importance": 0.028
+      },
+      {
+        "feature": "MagpieData avg_dev NValence",
+        "importance": 0.02776
+      },
+      {
+        "feature": "MagpieData avg_dev GSvolume_pa",
+        "importance": 0.02648
+      },
+      {
+        "feature": "MagpieData mean Electronegativity",
+        "importance": 0.02593
+      },
+      {
+        "feature": "MagpieData mean GSvolume_pa",
+        "importance": 0.02363
+      },
+      {
+        "feature": "MagpieData avg_dev NpUnfilled",
+        "importance": 0.02355
+      },
+      {
+        "feature": "MagpieData avg_dev Electronegativity",
+        "importance": 0.02308
+      },
+      {
+        "feature": "MagpieData mean GSbandgap",
+        "importance": 0.02256
+      }
+    ],
+    "ExtraTrees": [
+      {
+        "feature": "MagpieData avg_dev NUnfilled",
+        "importance": 0.11306
+      },
+      {
+        "feature": "MagpieData avg_dev MendeleevNumber",
+        "importance": 0.07236
+      },
+      {
+        "feature": "MagpieData avg_dev NpUnfilled",
+        "importance": 0.04328
+      },
+      {
+        "feature": "MagpieData mean MendeleevNumber",
+        "importance": 0.03038
+      },
+      {
+        "feature": "MagpieData maximum Electronegativity",
+        "importance": 0.03002
+      },
+      {
+        "feature": "MagpieData avg_dev CovalentRadius",
+        "importance": 0.02841
+      },
+      {
+        "feature": "MagpieData avg_dev NdValence",
+        "importance": 0.02305
+      },
+      {
+        "feature": "MagpieData mean Electronegativity",
+        "importance": 0.02297
+      },
+      {
+        "feature": "MagpieData mean NdValence",
+        "importance": 0.02254
+      },
+      {
+        "feature": "MagpieData avg_dev MeltingT",
+        "importance": 0.02197
+      },
+      {
+        "feature": "MagpieData mean MeltingT",
+        "importance": 0.02188
+      },
+      {
+        "feature": "MagpieData avg_dev GSbandgap",
+        "importance": 0.02134
+      },
+      {
+        "feature": "MagpieData mean Column",
+        "importance": 0.02129
+      },
+      {
+        "feature": "MagpieData mean NpValence",
+        "importance": 0.02117
+      },
+      {
+        "feature": "MagpieData avg_dev GSvolume_pa",
+        "importance": 0.01974
+      }
+    ],
+    "XGBoost": [
+      {
+        "feature": "MagpieData minimum Number",
+        "importance": 0.36277
+      },
+      {
+        "feature": "MagpieData maximum Electronegativity",
+        "importance": 0.36002
+      },
+      {
+        "feature": "MagpieData avg_dev NUnfilled",
+        "importance": 0.03451
+      },
+      {
+        "feature": "MagpieData maximum NdValence",
+        "importance": 0.02084
+      },
+      {
+        "feature": "MagpieData avg_dev CovalentRadius",
+        "importance": 0.02041
+      },
+      {
+        "feature": "MagpieData range Electronegativity",
+        "importance": 0.01483
+      },
+      {
+        "feature": "MagpieData maximum GSvolume_pa",
+        "importance": 0.01393
+      },
+      {
+        "feature": "MagpieData range CovalentRadius",
+        "importance": 0.01083
+      },
+      {
+        "feature": "MagpieData maximum MendeleevNumber",
+        "importance": 0.00844
+      },
+      {
+        "feature": "MagpieData range MendeleevNumber",
+        "importance": 0.00842
+      },
+      {
+        "feature": "MagpieData minimum MendeleevNumber",
+        "importance": 0.0074
+      },
+      {
+        "feature": "MagpieData range Number",
+        "importance": 0.00662
+      },
+      {
+        "feature": "MagpieData maximum NValence",
+        "importance": 0.00625
+      },
+      {
+        "feature": "MagpieData mean MendeleevNumber",
+        "importance": 0.00606
+      },
+      {
+        "feature": "MagpieData avg_dev NdValence",
+        "importance": 0.00574
+      }
+    ],
+    "Bagging": [
+      {
+        "feature": "MagpieData avg_dev NUnfilled",
+        "importance": 0.19286
+      },
+      {
+        "feature": "MagpieData avg_dev CovalentRadius",
+        "importance": 0.0542
+      },
+      {
+        "feature": "MagpieData avg_dev MendeleevNumber",
+        "importance": 0.04678
+      },
+      {
+        "feature": "MagpieData mean MendeleevNumber",
+        "importance": 0.04501
+      },
+      {
+        "feature": "MagpieData avg_dev MeltingT",
+        "importance": 0.03226
+      },
+      {
+        "feature": "MagpieData maximum Electronegativity",
+        "importance": 0.03135
+      },
+      {
+        "feature": "MagpieData mean MeltingT",
+        "importance": 0.02858
+      },
+      {
+        "feature": "MagpieData avg_dev GSbandgap",
+        "importance": 0.02772
+      },
+      {
+        "feature": "MagpieData avg_dev NValence",
+        "importance": 0.02758
+      },
+      {
+        "feature": "MagpieData avg_dev GSvolume_pa",
+        "importance": 0.02624
+      },
+      {
+        "feature": "MagpieData mean Electronegativity",
+        "importance": 0.02588
+      },
+      {
+        "feature": "MagpieData avg_dev NpUnfilled",
+        "importance": 0.02362
+      },
+      {
+        "feature": "MagpieData mean GSvolume_pa",
+        "importance": 0.02355
+      },
+      {
+        "feature": "MagpieData avg_dev Electronegativity",
+        "importance": 0.02345
+      },
+      {
+        "feature": "MagpieData avg_dev NpValence",
+        "importance": 0.02295
+      }
+    ]
+  },
+  "top10_importance_overlap": {
+    "RandomForest_vs_ExtraTrees": 6,
+    "RandomForest_vs_XGBoost": 3,
+    "RandomForest_vs_Bagging": 10,
+    "ExtraTrees_vs_XGBoost": 3,
+    "ExtraTrees_vs_Bagging": 6,
+    "XGBoost_vs_Bagging": 3
+  },
+  "partial_dependence_best_model": {
+    "model": "AdaBoost",
+    "features": {
+      "MagpieData range Electronegativity": {
+        "grid": [
+          1.54,
+          1.79,
+          1.81,
+          2.08,
+          2.11,
+          2.33,
+          2.35,
+          2.65
+        ],
+        "avg_log1p_uptake": [
+          0.8832,
+          0.8832,
+          0.8832,
+          0.8832,
+          0.8832,
+          0.893,
+          0.893,
+          0.5697
+        ]
+      },
+      "MagpieData avg_dev NUnfilled": {
+        "grid": [
+          1.0272,
+          1.0552,
+          1.0832,
+          1.1112,
+          1.1392,
+          1.1672,
+          1.1952,
+          1.2232,
+          1.2512,
+          1.2792,
+          1.3072,
+          1.3352,
+          1.3632,
+          1.3912,
+          1.4192
+        ],
+        "avg_log1p_uptake": [
+          0.8719,
+          0.8719,
+          0.8719,
+          0.8719,
+          0.8719,
+          0.8719,
+          0.8719,
+          0.8719,
+          0.8808,
+          0.8893,
+          0.8896,
+          0.8899,
+          0.8926,
+          0.8911,
+          0.8913
+        ]
+      }
+    }
+  }
+}

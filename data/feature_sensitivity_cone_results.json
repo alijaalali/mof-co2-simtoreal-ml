@@ -1,0 +1,42 @@
+{
+  "AdaBoost": {
+    "base_R2_in_distribution": -0.5433420001731866,
+    "base_R2_zero_shot": -0.07831813997189174,
+    "in_distribution_R2_drop": {
+      "MagpieData avg_dev NUnfilled": 0.009507821916022396,
+      "MagpieData maximum Electronegativity": 0.0002719253987093939,
+      "MagpieData avg_dev MendeleevNumber": 0.010735542144159638,
+      "MagpieData avg_dev CovalentRadius": 0.0014530583878284765,
+      "MagpieData mean MendeleevNumber": 0.001476293685153962,
+      "MagpieData avg_dev NdValence": 0.004418375162381372
+    },
+    "zero_shot_R2_drop": {
+      "MagpieData avg_dev NUnfilled": -0.01121977436824948,
+      "MagpieData maximum Electronegativity": 0.0,
+      "MagpieData avg_dev MendeleevNumber": 0.0009606395278175972,
+      "MagpieData avg_dev CovalentRadius": -0.00035938928706542584,
+      "MagpieData mean MendeleevNumber": -0.005778443710111936,
+      "MagpieData avg_dev NdValence": -0.001043806384507251
+    }
+  },
+  "RandomForest": {
+    "base_R2_in_distribution": 0.07187970314586067,
+    "base_R2_zero_shot": -0.23604352417709618,
+    "in_distribution_R2_drop": {
+      "MagpieData avg_dev NUnfilled": -0.015640871862753158,
+      "MagpieData maximum Electronegativity": -0.0018302334692770095,
+      "MagpieData avg_dev MendeleevNumber": -0.06926834273121599,
+      "MagpieData avg_dev CovalentRadius": -0.040855993041453986,
+      "MagpieData mean MendeleevNumber": -0.027095275327839684,
+      "MagpieData avg_dev NdValence": -0.035737641220556414
+    },
+    "zero_shot_R2_drop": {
+      "MagpieData avg_dev NUnfilled": 0.050820892042218756,
+      "MagpieData maximum Electronegativity": -4.4408920985006264e-17,
+      "MagpieData avg_dev MendeleevNumber": -0.0021094943488096487,
+      "MagpieData avg_dev CovalentRadius": 0.007189782603532646,
+      "MagpieData mean MendeleevNumber": -0.00638368403457894,
+      "MagpieData avg_dev NdValence": -0.008172959830917082
+    }
+  }
+}

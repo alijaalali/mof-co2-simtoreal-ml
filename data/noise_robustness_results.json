@@ -1,0 +1,122 @@
+{
+  "RandomForest": [
+    {
+      "noise_std": 0.0,
+      "in_dist_R2": 0.0596,
+      "zero_shot_R2": -0.1994,
+      "elapsed_sec": 153.3
+    },
+    {
+      "noise_std": 0.25,
+      "in_dist_R2": -0.0155,
+      "zero_shot_R2": -0.1918,
+      "elapsed_sec": 157.5
+    },
+    {
+      "noise_std": 0.5,
+      "in_dist_R2": -0.2727,
+      "zero_shot_R2": -0.2461,
+      "elapsed_sec": 164.4
+    }
+  ],
+  "ExtraTrees": [
+    {
+      "noise_std": 0.0,
+      "in_dist_R2": -0.0615,
+      "zero_shot_R2": -0.2769,
+      "elapsed_sec": 80.0
+    },
+    {
+      "noise_std": 0.25,
+      "in_dist_R2": -0.213,
+      "zero_shot_R2": -0.3011,
+      "elapsed_sec": 81.2
+    },
+    {
+      "noise_std": 0.5,
+      "in_dist_R2": -0.796,
+      "zero_shot_R2": -0.2673,
+      "elapsed_sec": 82.0
+    }
+  ],
+  "Bagging": [
+    {
+      "noise_std": 0.0,
+      "in_dist_R2": 0.0556,
+      "zero_shot_R2": -0.1936,
+      "elapsed_sec": 70.6
+    },
+    {
+      "noise_std": 0.25,
+      "in_dist_R2": -0.0237,
+      "zero_shot_R2": -0.1612,
+      "elapsed_sec": 69.8
+    },
+    {
+      "noise_std": 0.5,
+      "in_dist_R2": -0.3014,
+      "zero_shot_R2": -0.3093,
+      "elapsed_sec": 72.6
+    }
+  ],
+  "AdaBoost": [
+    {
+      "noise_std": 0.0,
+      "in_dist_R2": -0.4105,
+      "zero_shot_R2": -0.1156,
+      "elapsed_sec": 450.5
+    },
+    {
+      "noise_std": 0.25,
+      "in_dist_R2": 0.0809,
+      "zero_shot_R2": -0.2201,
+      "elapsed_sec": 218.6
+    },
+    {
+      "noise_std": 0.5,
+      "in_dist_R2": 0.1462,
+      "zero_shot_R2": -0.2992,
+      "elapsed_sec": 164.7
+    }
+  ],
+  "XGBoost": [
+    {
+      "noise_std": 0.0,
+      "in_dist_R2": 0.1993,
+      "zero_shot_R2": -0.2164,
+      "elapsed_sec": 29.9
+    },
+    {
+      "noise_std": 0.25,
+      "in_dist_R2": 0.194,
+      "zero_shot_R2": -0.3077,
+      "elapsed_sec": 29.1
+    },
+    {
+      "noise_std": 0.5,
+      "in_dist_R2": 0.1809,
+      "zero_shot_R2": -0.2511,
+      "elapsed_sec": 29.6
+    }
+  ],
+  "LinearRegression": [
+    {
+      "noise_std": 0.0,
+      "in_dist_R2": 0.1529,
+      "zero_shot_R2": -2422.7773,
+      "elapsed_sec": 4.1
+    },
+    {
+      "noise_std": 0.25,
+      "in_dist_R2": 0.1533,
+      "zero_shot_R2": -2397.3475,
+      "elapsed_sec": 4.1
+    },
+    {
+      "noise_std": 0.5,
+      "in_dist_R2": 0.152,
+      "zero_shot_R2": -2383.727,
+      "elapsed_sec": 4.1
+    }
+  ]
+}

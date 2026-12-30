@@ -1,0 +1,210 @@
+{
+  "in_distribution_top_features": [
+    {
+      "feature": "MagpieData avg_dev NUnfilled",
+      "mean_abs_shap": 0.06733
+    },
+    {
+      "feature": "MagpieData maximum Electronegativity",
+      "mean_abs_shap": 0.022072
+    },
+    {
+      "feature": "MagpieData avg_dev MendeleevNumber",
+      "mean_abs_shap": 0.021355
+    },
+    {
+      "feature": "MagpieData avg_dev CovalentRadius",
+      "mean_abs_shap": 0.020429
+    },
+    {
+      "feature": "MagpieData mean MendeleevNumber",
+      "mean_abs_shap": 0.016504
+    },
+    {
+      "feature": "MagpieData avg_dev NValence",
+      "mean_abs_shap": 0.009368
+    },
+    {
+      "feature": "MagpieData avg_dev NdValence",
+      "mean_abs_shap": 0.009099
+    },
+    {
+      "feature": "MagpieData mean NdValence",
+      "mean_abs_shap": 0.007523
+    },
+    {
+      "feature": "MagpieData avg_dev NpUnfilled",
+      "mean_abs_shap": 0.006613
+    },
+    {
+      "feature": "MagpieData avg_dev NpValence",
+      "mean_abs_shap": 0.005871
+    },
+    {
+      "feature": "MagpieData mean Electronegativity",
+      "mean_abs_shap": 0.005308
+    },
+    {
+      "feature": "MagpieData mean MeltingT",
+      "mean_abs_shap": 0.005248
+    },
+    {
+      "feature": "MagpieData avg_dev Number",
+      "mean_abs_shap": 0.004743
+    },
+    {
+      "feature": "MagpieData avg_dev GSbandgap",
+      "mean_abs_shap": 0.004624
+    },
+    {
+      "feature": "MagpieData avg_dev Electronegativity",
+      "mean_abs_shap": 0.004392
+    },
+    {
+      "feature": "MagpieData avg_dev GSvolume_pa",
+      "mean_abs_shap": 0.004157
+    },
+    {
+      "feature": "MagpieData range Electronegativity",
+      "mean_abs_shap": 0.003741
+    },
+    {
+      "feature": "MagpieData mean NUnfilled",
+      "mean_abs_shap": 0.00365
+    },
+    {
+      "feature": "MagpieData avg_dev AtomicWeight",
+      "mean_abs_shap": 0.003602
+    },
+    {
+      "feature": "MagpieData avg_dev MeltingT",
+      "mean_abs_shap": 0.003529
+    },
+    {
+      "feature": "MagpieData range MendeleevNumber",
+      "mean_abs_shap": 0.003233
+    },
+    {
+      "feature": "MagpieData maximum GSvolume_pa",
+      "mean_abs_shap": 0.00317
+    },
+    {
+      "feature": "MagpieData mean GSbandgap",
+      "mean_abs_shap": 0.003063
+    },
+    {
+      "feature": "MagpieData avg_dev Column",
+      "mean_abs_shap": 0.003027
+    },
+    {
+      "feature": "MagpieData mean NValence",
+      "mean_abs_shap": 0.002969
+    }
+  ],
+  "zero_shot_top_features": [
+    {
+      "feature": "MagpieData avg_dev NUnfilled",
+      "mean_abs_shap": 0.052047
+    },
+    {
+      "feature": "MagpieData avg_dev MendeleevNumber",
+      "mean_abs_shap": 0.026497
+    },
+    {
+      "feature": "MagpieData mean MendeleevNumber",
+      "mean_abs_shap": 0.026103
+    },
+    {
+      "feature": "MagpieData avg_dev CovalentRadius",
+      "mean_abs_shap": 0.023737
+    },
+    {
+      "feature": "MagpieData avg_dev NdValence",
+      "mean_abs_shap": 0.012442
+    },
+    {
+      "feature": "MagpieData maximum Electronegativity",
+      "mean_abs_shap": 0.011919
+    },
+    {
+      "feature": "MagpieData mean NdValence",
+      "mean_abs_shap": 0.010214
+    },
+    {
+      "feature": "MagpieData avg_dev Number",
+      "mean_abs_shap": 0.010097
+    },
+    {
+      "feature": "MagpieData maximum GSvolume_pa",
+      "mean_abs_shap": 0.008174
+    },
+    {
+      "feature": "MagpieData avg_dev NpUnfilled",
+      "mean_abs_shap": 0.007659
+    },
+    {
+      "feature": "MagpieData avg_dev NValence",
+      "mean_abs_shap": 0.007602
+    },
+    {
+      "feature": "MagpieData avg_dev GSvolume_pa",
+      "mean_abs_shap": 0.007163
+    },
+    {
+      "feature": "MagpieData avg_dev AtomicWeight",
+      "mean_abs_shap": 0.007148
+    },
+    {
+      "feature": "MagpieData range GSvolume_pa",
+      "mean_abs_shap": 0.006664
+    },
+    {
+      "feature": "MagpieData mean Electronegativity",
+      "mean_abs_shap": 0.005803
+    },
+    {
+      "feature": "MagpieData mean GSbandgap",
+      "mean_abs_shap": 0.005189
+    },
+    {
+      "feature": "MagpieData mean MeltingT",
+      "mean_abs_shap": 0.005143
+    },
+    {
+      "feature": "MagpieData avg_dev Electronegativity",
+      "mean_abs_shap": 0.004843
+    },
+    {
+      "feature": "MagpieData avg_dev MeltingT",
+      "mean_abs_shap": 0.004319
+    },
+    {
+      "feature": "MagpieData range Electronegativity",
+      "mean_abs_shap": 0.004261
+    },
+    {
+      "feature": "MagpieData avg_dev GSbandgap",
+      "mean_abs_shap": 0.00412
+    },
+    {
+      "feature": "MagpieData mean NValence",
+      "mean_abs_shap": 0.003898
+    },
+    {
+      "feature": "MagpieData mean GSvolume_pa",
+      "mean_abs_shap": 0.003632
+    },
+    {
+      "feature": "MagpieData range MendeleevNumber",
+      "mean_abs_shap": 0.003583
+    },
+    {
+      "feature": "MagpieData avg_dev NpValence",
+      "mean_abs_shap": 0.003522
+    }
+  ],
+  "n_sim_explained": 1500,
+  "n_real_explained": 43,
+  "top10_overlap_count": 8,
+  "rf_max_depth": 15
+}
