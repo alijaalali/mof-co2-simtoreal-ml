@@ -1,7 +1,7 @@
-"""Paper 39, script 25: build every main-text figure from the already-
-computed, already-verified result JSONs on disk. No model is refit here
-except the cone-figure script (24), which saves its own result file
-consumed below."""
+"""Build every main-text figure from the already-computed, already-
+verified result JSONs on disk. No model is refit here except the
+cone-figure script (24), which saves its own result file consumed
+below."""
 import os
 import sys
 
@@ -201,7 +201,7 @@ def fig7_noise_hp_sensitivity():
         ax.plot(stds, zs, "o-", color=colors.get(name, "gray"), label=model_label(name), lw=2)
     ax.set_xlabel("Synthetic label-noise std. dev. added to training targets")
     ax.set_ylabel("Zero-shot $R^2$")
-    ax.set_title("(a) Synthetic label noise does not explain the collapse\n(5 headline models; all 24 in Supporting Information Table 10)")
+    ax.set_title("(a) Synthetic label noise does not explain the collapse\n(5 headline models; all 24 in Supporting Information Table S10)")
     ax.legend(frameon=False, fontsize=8, loc="upper left", bbox_to_anchor=(1.02, 1.0))
 
     ax2 = axes[1]
@@ -212,7 +212,7 @@ def fig7_noise_hp_sensitivity():
         ax2.plot(xs, zs, "o-", color=colors.get(name, "gray"), label=model_label(name), lw=2)
     ax2.set_xlabel("Model capacity (number of estimators)")
     ax2.set_ylabel("Zero-shot $R^2$")
-    ax2.set_title("(b) Hyperparameter/capacity tuning does not explain it either\n(5 headline models; 17 of 24 in Supporting Information Table 10)")
+    ax2.set_title("(b) Hyperparameter/capacity tuning does not explain it either\n(5 headline models; 17 of 24 in Supporting Information Table S10)")
     ax2.legend(frameon=False, fontsize=8, loc="upper left", bbox_to_anchor=(1.02, 1.0))
     fig.tight_layout()
     savefig(fig, "fig7_noise_hp_sensitivity.png")
